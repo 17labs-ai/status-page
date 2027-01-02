@@ -1,7 +1,7 @@
 url: https://sso.17labs.ai/auth/realms/agentwake/protocol/openid-connect/auth?client_id=agentwake-chatgpt-client&redirect_uri=https%3A%2F%2Fchatgpt.com%2Fconnector_platform_oauth_redirect&response_type=code&scope=openid
 status: up
 code: 200
-responseTime: 195
-lastUpdated: 2027-01-01T03:23:53.591Z
+responseTime: 452
+lastUpdated: 2027-01-02T02:58:53.978Z
 startTime: 2026-11-14T11:45:51.950Z
 generator: Upptime <https://github.com/upptime/upptime>
